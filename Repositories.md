@@ -71,7 +71,6 @@ Set to `null` if the script needs no trigger.
 **If your still reading this far I've made repo's even easy for you to make** <br>
 <br>
 Jsmacros Settings → synapmc → Repos → Open Repo Browser <br>
-`In Browser`<br>
 Create Manifest → Enter the values you dream of for your script but hold off on source url's <br>
 If your stuck ask Chatgtp <br>
 
@@ -79,7 +78,7 @@ Press download manifest.json and add that to a github you just now found out you
 Find `manifest.json` on GitHub, click **Raw**, copy the URL.
 * It will look like: `https://raw.githubusercontent.com/you/myrepo/main/manifest.json `<br>
 * This is the url you will be sharing to other player's soon so they can see your scripts <br>
-<br>
+
 Upload your scripts to github as well and get the same raw url like you did with manifest.json.<br>
 Now we journey back to Synapmc in your browser and add your repo source url `manifest.json` and script urls in source after pressing add script.<br>
 Now go and share your url to `manifest.json` to everyone you know.
