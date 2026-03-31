@@ -7,8 +7,6 @@
 `sendRaw(json)` | Sends a Json string
 `isConnected()` | Returns `true` if at least one client is connected.
 
-* The program that is 
-
 | Repo | Info |
 |-----------|------|
 `add(url <string to raw manifest>)` | Add a repo
@@ -16,8 +14,6 @@
 `remove(name)` | Uninstall a script
 `list()` | List all scripts from a repo
 `getString(name)` | Returns the raw string from source or installed file
-
-* The program that is 
 
 | Other | Info |
 |-----------------|-----------|
