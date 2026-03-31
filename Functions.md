@@ -12,8 +12,9 @@
 `add(url <string to raw manifest>)` | Add a repo
 `install(name, fillpath <string> or nil <defaults to library>`  | Installs a script
 `remove(name)` | Uninstall a script
-`list()` | List all scripts from a repo
+`list()` | List all scripts from a repo or in repo(name)
 `getString(name)` | Returns the raw string from source or installed file
+`refresh()`| pulls the latest manifest
 
 | Other | Info |
 |-----------------|-----------|
