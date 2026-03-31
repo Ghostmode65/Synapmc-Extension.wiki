@@ -11,11 +11,13 @@
 
 | Repo | Info |
 |-----------|------|
-| `add(url <string to raw manifest>)` | Add a repo
+`add(url <string to raw manifest>)` | Add a repo
 `install(name, fillpath <string> or nil <defaults to library>`  | Installs a script
 `remove(name)` | Uninstall a script
-`list(name or nil <returns all scripts>)` | List all scripts from a repo
+`list()` | List all scripts from a repo
 `getString(name)` | Returns the raw string from source or installed file
+
+* The program that is 
 
 | Other | Info |
 |-----------------|-----------|
