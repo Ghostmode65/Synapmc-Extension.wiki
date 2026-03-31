@@ -1,4 +1,6 @@
-## Connecting external programs your minecraft client
+## Connecting external programs to your minecraft client
+
+This page is if your making a program to connect to jsmacro, this isn't a how to guide, if your using someone else's program to connect to minecraft and having issues reach out to them. 
 
 Info:
 The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files. 
