@@ -1,0 +1,38 @@
+## Connecting external programs to the bridge server
+
+**To enable in game go to jsmacro's settings<br>**
+`synapmc → Webhook → Enabled = true`.
+
+If the client has a password the **first** message you send must be an authentication message.
+
+```
+→ {"type":"auth","password":"yourpassword"}
+← {"type":"auth","status":"ok"}
+```
+
+
+### Sending messages to the game
+After connecting (and authenticating if required), you can send commands:
+
+| Type | Fields | Effect |
+|------|--------|--------|
+| `exec` | `lang`, `script` | Runs a script inside Minecraft. `lang` is `"lua"`, `"js"`, or `"py"`. |
+
+```json
+{ "type":"exec" , "lang":"lua" , "script":"print('hello from outside')"}
+```
+
+If the script throws, the server replies with `{"type":"error","message":"..."}` back to the sender only.
+
+### Server Notifications
+
+The server may send these at any time:
+
+| Type | When |
+|------|------|
+| `{"type":"connected","status":"ok"}` | Right after connecting (no-auth only) |
+| `{"type":"auth","status":"ok"}` | Right after a successful auth |
+| `{"type":"log","message":"..."}` | `synapmc:webhook():log(msg)` |
+| `{"type":"<custom>","message":"..."}` |`synapmc:webhook():send(type, msg)` |
+| `{"type":"error","message":"..."}` | A script error or custom log from you |
+
