@@ -1,0 +1,23 @@
+**Docs**
+
+| Webhook | Info |
+|-----------------|-----------|
+`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to all connected clients.
+`log(message <string>) ` |  Short for `send("log", message)`.
+`sendRaw(json)` | Sends a Json string
+`isConnected()` | Returns `true` if at least one client is connected.
+
+* The program that is 
+
+| Repo | Info |
+|-----------|------|
+| `add(url <string to raw manifest>)` | Add a repo
+`install(name, fillpath <string> or nil <defaults to library>`  | Installs a script
+`remove(name)` | Uninstall a script
+`list()` | List all scripts from a repo
+`getString(name)` | Returns the raw string from source or installed file
+
+| Other | Info |
+|-----------------|-----------|
+`roaming()` | returns absolute path to `/.jsmacros/` folder where all minecraft client's are in unity
+`download(url <string>, savePath <string>, overwrite <boolean>)` | Downloads a file relative to roaming/.jsMacros/ <br> Returns filename
