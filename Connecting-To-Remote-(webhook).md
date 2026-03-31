@@ -1,9 +1,17 @@
 ## Connecting external programs your minecraft client
 
+Info:
+The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files. 
+
+* Same machine: `127.0.0.1:<webhookPort>` (default port `8765`)<br>
+* Local network: the machine's LAN IP, e.g. `192.168.1.42:8765`<br>
+* External network: if you don't know what your doing, probably don't do this, not safe to raw dog straight from the client. <br>
+
+
 **To enable in game go to jsmacro's settings<br>**
 `synapmc → Webhook → Enabled = true`.
 
-If the client has a password the **first** message you send must be an authentication message.
+If the client has a password the **first** message you send must be an authentication message. Send each json object as 1 line.
 
 ```
 → {"type":"auth","password":"yourpassword"}
