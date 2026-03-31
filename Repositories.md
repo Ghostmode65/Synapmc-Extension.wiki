@@ -1,6 +1,6 @@
 # Creating a SynapMc Repo
 
-A repo is basically a text file that list a bunch of links with some hashtags before each link.
+A repo is basically a text file that list a bunch of links with some hashtags.
 
 ---
 
