@@ -1,4 +1,4 @@
-## Connecting external programs to the bridge server
+## Connecting external programs your minecraft client
 
 **To enable in game go to jsmacro's settings<br>**
 `synapmc → Webhook → Enabled = true`.
