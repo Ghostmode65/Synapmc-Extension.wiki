@@ -68,13 +68,7 @@ Set to `null` if the script needs no trigger.
 ```
 
 ---
-## Adding repos to SynapMc
-Jsmacros Settings → synapmc → Repos → Open Repo Browser <br>
-`In Browser`<br>
-Click Add Repo and past in the raw `manifest.json` url.<br>
-<br>
-
-**If your reading this far I've made repo's even easy for you to make** <br>
+**If your still reading this far I've made repo's even easy for you to make** <br>
 <br>
 Jsmacros Settings → synapmc → Repos → Open Repo Browser <br>
 `In Browser`<br>
