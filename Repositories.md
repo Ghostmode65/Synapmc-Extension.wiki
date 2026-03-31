@@ -5,8 +5,6 @@ A repo is basically a text file that list a bunch of links with some hashtags be
 ---
 
 ## Manifest
-Make a text file but with .json at the end instead of txt `Manifest.json`
-
 
 ```json
 {
@@ -19,7 +17,6 @@ Make a text file but with .json at the end instead of txt `Manifest.json`
 
 
 ---
-
 ## Script entry
 
 ```json
