@@ -29,7 +29,7 @@ After connecting (and authenticating if required), you can send commands:
 | `exec` | `lang`, `script` | Runs a script inside Minecraft. `lang` is `"lua"`, `"js"`, or `"py"`. |
 
 ```json
-{ "type":"exec" , "lang":"lua" , "script":"print('hello from outside')"}
+{ "type":"exec" , "lang":"lua" , "script":"Chat:log('hellow world')"}
 ```
 
 If the script throws, the server replies with `{"type":"error","message":"..."}` back to the sender only.
