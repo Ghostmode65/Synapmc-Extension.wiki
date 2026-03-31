@@ -54,6 +54,8 @@ A repo is basically a text file that list a bunch of links with some hashtags be
 
 ## `register` field
 
+Scripts that planned to be registered have to be in the macro folder, you will see a ⚠ warning label if your script doesn't end up in script/macro/ while having register values set.
+
 Set to `null` if the script needs no trigger.
 
 **Key binding:**
