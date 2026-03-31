@@ -18,5 +18,5 @@
 
 | Other | Info |
 |-----------------|-----------|
-`roaming()` | returns absolute path to `/.jsmacros/` folder where all minecraft client's are in unity
+`roaming()`| returns absolute path to `/.jsmacros/` folder where all minecraft client's are in unity
 `download(url <string>, savePath <string>, overwrite <boolean>)` | Downloads a file relative to roaming/.jsMacros/ <br> Returns filename
