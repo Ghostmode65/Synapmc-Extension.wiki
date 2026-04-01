@@ -20,3 +20,6 @@
 |-----------------|-----------|
 `roaming()`| returns absolute path to `/.jsmacros/` folder where all minecraft client's are in unity
 `download(url <string>, savePath <string>, overwrite <boolean>)` | Downloads a file relative to roaming/.jsMacros/ <br> Returns filename
+
+##Extra:
+- Any script in `script/load` is ran at game launch
