@@ -1,5 +1,5 @@
 ## Installing
-Download the a [Jar](https://github.com/Ghostmode65/Synapcmc-Extension/releases/) from releases and place in your `.minecraft\config\jsMacros\LanguageExtensions\` folder then launch your game. Or execute [installer.js](https://github.com/Ghostmode65/Synapcmc-Extension/releases/download/) with jsmacros.
+Download the a [Jar](https://github.com/Ghostmode65/Synapcmc-Extension/releases/) from releases and place in your `.minecraft\config\jsMacros\LanguageExtensions\` folder then launch your game. Or execute [installer.js](https://github.com/Ghostmode65/Synapcmc-Extension/releases/) with jsmacros.
 
 #### Adding a SynapMc Repo
 Jsmacros Settings → synapmc → Repos → Open Repo Browser <br>
