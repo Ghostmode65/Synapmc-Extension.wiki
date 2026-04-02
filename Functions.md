@@ -7,14 +7,16 @@
 `sendRaw(json)` | Sends a Json string
 `isConnected()` | Returns `true` if at least one client is connected.
 
-| Repo | Info |
+| Repo <repo name/null> | Info |
 |-----------|------|
-`add(url <string to raw manifest>)` | Add a repo
-`install(name, fillpath <string> or nil <defaults to library>`  | Installs a script
-`remove(name)` | Uninstall a script
-`list()` | List all scripts from a repo or in repo(name)
-`getString(name)` | Returns the raw string from source or installed file
-`refresh()`| pulls the latest manifest
+`add(url <string to raw manifest>)` | Add a repo |
+`remove(name)` | Uninstall a script |
+`list()` | List all scripts from a repo or in repo(name) |
+`getString(name)` | Returns the raw string from source, useful for load() and getting callbacks|
+`refresh()`| pulls the latest manifest |
+`isInstalled(name)` | returns a true if installed|
+`install(name)` | supports jar, exe and scripts|
+
 
 | Other | Info |
 |-----------------|-----------|
