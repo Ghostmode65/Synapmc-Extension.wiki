@@ -85,4 +85,10 @@ Upload your scripts to github as well and get the same raw url like you did with
 Now we journey back to Synapmc in your browser and add your repo source url `manifest.json` and script urls in source after pressing add script.<br>
 Now go and share your url to `manifest.json` to everyone you know.
 
+## File Types
+| Field | Description |
+|-------|------------|
+| `jar` | Will download to `/LanguageExtensions/` folder |
+| `exe` | Will download to the desktop  |
+
 
