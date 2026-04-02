@@ -15,7 +15,7 @@
 `getString(name)` | Returns the raw string from source, useful for load() and getting callbacks|
 `refresh()`| pulls the latest manifest |
 `isInstalled(name)` | returns a true if installed|
-`install(name)` | supports jar, exe and scripts|
+`install(name)` | supports jar, exe and scripts. check out [Repositories](../../wiki/Repositories) to see download locations|
 
 
 | Other | Info |
