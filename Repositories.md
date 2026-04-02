@@ -46,7 +46,7 @@ A repo is basically a text file that list a bunch of links with some hashtags.
 | `destination` | string | Install path hint, relative to `.jsMacros/`. Usually `"scripts/library/"` or `"scripts/macros/"`. SynapMc appends `<repoName>/` automatically to avoid collisions. |
 | `version` | string | Overwrites only occur if version number is higher then currently installed. |
 | `imageurl` | string\|null | Banner image for the card. Wide images (3:1 ratio or wider) display best. Set `null` to skip. |
-| `isApi` | boolean | This is prevents bare script execution, instead requires getString() to allow for callbacks|
+| `category` | string| Api is for scripts that need callbacks as executing from synap doesn't support, use getString() to get the string and load|
 | `isExecuteReady` | boolean | If your script ready to use right out the box, Execute button appears in the dashboard (requires webhook). |
 | `register` | object\|null | Auto-registers a JsMacros trigger on install. See below. |
 
