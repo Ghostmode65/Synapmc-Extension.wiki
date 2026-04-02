@@ -11,7 +11,7 @@
 |-----------|------|
 `add(url <string to raw manifest>)` | Add a repo |
 `remove(name)` | Uninstall a script |
-`list()` | List all scripts from a repo or in repo(name) |
+`list()` | List all scripts from a repo or in repo(name) as map with manifests values|
 `getString(name)` | Returns the raw string from source, useful for load() and getting callbacks|
 `refresh()`| pulls the latest manifest |
 `isInstalled(name)` | returns a true if installed|
