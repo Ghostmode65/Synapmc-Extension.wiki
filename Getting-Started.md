@@ -5,3 +5,6 @@ Download the a [Jar](https://github.com/Ghostmode65/Synapcmc-Extension/releases/
 Jsmacros Settings → synapmc → Repos → Open Repo Browser <br>
 A browser will open <br>
 Click Add Repo and paste in the raw `manifest.json` url.<br>
+
+### Synapmc Repo <br>
+`https://raw.githubusercontent.com/Ghostmode65/Synapcmc-Extension/refs/heads/main/repository/manifest.json`
