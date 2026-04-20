@@ -11,7 +11,7 @@ The remote is a plain tcp socket that allows other programs, other network devic
 
 
 **To enable in game go to jsmacro's settings<br>**
-`synapmc → Webhook → Enabled = true`.
+`synapmc → Tpc Port→ Enabled = true`.
 
 If the client has a password the **first** message you send must be an authentication message. Send each json object as 1 line.
 
@@ -42,7 +42,7 @@ The server may send these at any time:
 |------|------|
 | `{"type":"connected","status":"ok"}` | Right after connecting (no-auth only) |
 | `{"type":"auth","status":"ok"}` | Right after a successful auth |
-| `{"type":"log","message":"..."}` | `synapmc:webhook():log(msg)` |
-| `{"type":"<custom>","message":"..."}` |`synapmc:webhook():send(type, msg)` |
+| `{"type":"log","message":"..."}` | `synapmc:port():log(msg)` |
+| `{"type":"<custom>","message":"..."}` |`synapmc:port():send(type, msg)` |
 | `{"type":"error","message":"..."}` | A script error or custom log from you |
 
