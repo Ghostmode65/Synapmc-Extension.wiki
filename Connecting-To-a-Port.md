@@ -5,7 +5,7 @@ This page is if your making a program to connect to jsmacro, this isn't a how to
 Info:
 The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files. 
 
-* Same machine: `127.0.0.1:<webhookPort>` (default port `8765`)<br>
+* Same machine: `127.0.0.1:<port>` (default port `8765`)<br>
 * Local network: the machine's LAN IP, e.g. `192.168.1.42:8765`<br>
 * External network: if you don't know what your doing, probably don't do this, not safe to raw dog straight from the client. <br>
 
