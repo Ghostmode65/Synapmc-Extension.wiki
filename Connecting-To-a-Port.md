@@ -1,6 +1,6 @@
 ## Connecting external programs to your minecraft client
 
-This page is if your making a program to connect to jsmacro, this isn't a how to guide, if your using someone else's program to connect to minecraft with Synapmc and having issues reach out to them. 
+This page is if your making a program to connect to jsmacro, this isn't a how to guide, if your using someone else's program that has Synapmc as a dependency to connect to minecraft, reach out to them for issues. 
 
 Info:
 The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files from a client. 
