@@ -3,7 +3,7 @@
 This page is if your making a program to connect to jsmacro, this isn't a how to guide, if your using someone else's program to connect to minecraft and having issues reach out to them. 
 
 Info:
-The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files. 
+The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files from a client. 
 
 * Same machine: `127.0.0.1:<port>` (default port `8765`)<br>
 * Local network: the machine's LAN IP, e.g. `192.168.1.42:8765`<br>
@@ -34,9 +34,9 @@ After connecting (and authenticating if required), you can send commands:
 
 If the script throws, the server replies with `{"type":"error","message":"..."}` back to the sender only.
 
-### Server Notifications
+### Client Notifications
 
-The server may send these at any time:
+The Client may send these at any time:
 
 | Type | When |
 |------|------|
