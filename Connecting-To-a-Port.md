@@ -22,9 +22,12 @@ This initial response might be disabled by the client.<br>
 If the client has a password the **first** message you send must send is an authentication message. Send each json object as 1 line.
 
 ```
-→ {"type":"auth","password":"yourpassword"}
+→ {"type":"auth","password":"yourpassword","servername"}
 ← {"type":"auth","status":"ok"}
 ```
+
+You can send a name to the client if there is no password.
+{"type":"identify","name":"servername"}
 
 ### Sending messages to the game
 After connecting (and authenticating if required), you can send commands:
