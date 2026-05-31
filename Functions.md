@@ -6,7 +6,7 @@
 `sendRaw(json)` | Sends a Json string
 `isConnected()` | Returns `true` if at least one client is connected.
 `clientInfo()` | Sends Client info to connected programs.
-`:screenshot(name, resolution, x, y, width, height)`
+`screenshot(name, resolution, x, y, width, height)`
 
 `synapmc:port(nil)` sends to all connected clients.
 
