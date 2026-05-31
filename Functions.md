@@ -1,6 +1,6 @@
 **Docs**
 
-| Webhook | Info |
+| Tcp | Info |
 |-----------------|-----------|
 `send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to all connected clients.
 `log(message <string>) ` |  Short for `send("log", message)`.
