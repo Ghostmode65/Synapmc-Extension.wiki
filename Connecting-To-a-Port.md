@@ -1,6 +1,6 @@
 ## Connecting external programs to your minecraft client
 
-This page is if your making a program to connect to jsmacro, this isn't a how to guide, if your using someone else's program to connect to minecraft and having issues reach out to them. 
+This page is if your making a program to connect to jsmacro, this isn't a how to guide, if your using someone else's program to connect to minecraft with Synapmc and having issues reach out to them. 
 
 Info:
 The remote is a plain tcp socket that allows other programs, other network devices (on local network), and with some more effort external connections like with a phone to send and receive json files from a client. 
@@ -32,7 +32,7 @@ After connecting (and authenticating if required), you can send commands:
 { "type":"exec" , "lang":"lua" , "script":"Chat:log('hellow world')"}
 ```
 
-If the script throws, the client replies with `{"type":"error","message":"..."}` back to the connected sender.
+If the script throws an error, the client replies with `{"type":"error","message":"..."}` back to the connected sender.
 
 ### Client Notifications
 
