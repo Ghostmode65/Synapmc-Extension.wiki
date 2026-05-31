@@ -8,6 +8,8 @@
 `clientInfo()` | Sends Client info to connected programs.
 `:screenshot(name, resolution, x, y, width, height)`
 
+`synapmc:port(nil)` sends to all connected clients.
+
 ## Repository
 | `synapmc:repo(`<repo name/null>)` | Info |
 |-----------|------|
