@@ -32,7 +32,7 @@ After connecting (and authenticating if required), you can send commands:
 { "type":"exec" , "lang":"lua" , "script":"Chat:log('hellow world')"}
 ```
 
-If the script throws, the server replies with `{"type":"error","message":"..."}` back to the sender only.
+If the script throws, the client replies with `{"type":"error","message":"..."}` back to the connected sender.
 
 ### Client Notifications
 
