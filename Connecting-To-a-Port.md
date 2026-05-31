@@ -11,15 +11,20 @@ The remote is a plain tcp socket that allows other programs, other network devic
 
 
 **To enable in game go to jsmacro's settings<br>**
-`synapmc → Tpc Port→ Enabled = true`.
+`synapmc → Tpc Port→ Enabled = true`.<br>
 
-If the client has a password the **first** message you send must be an authentication message. Send each json object as 1 line.
+## After Connecting
+
+Upon connecting the server/program will receive info from the client. <br>
+` ← {"type":"client_info","client":{"version":"1.8.9","name":"Steve","uuid":"...","headUrl":""}}` <br>
+This initial response might be disabled by the client.<br>
+
+If the client has a password the **first** message you send must send is an authentication message. Send each json object as 1 line.
 
 ```
 → {"type":"auth","password":"yourpassword"}
 ← {"type":"auth","status":"ok"}
 ```
-
 
 ### Sending messages to the game
 After connecting (and authenticating if required), you can send commands:
@@ -45,4 +50,3 @@ The Client may send these at any time:
 | `{"type":"log","message":"..."}` | `synapmc:port():log(msg)` |
 | `{"type":"<custom>","message":"..."}` |`synapmc:port():send(type, msg)` |
 | `{"type":"error","message":"..."}` | A script error or custom log from you |
-
