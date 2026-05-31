@@ -22,7 +22,7 @@
 `isInstalled(name)` | returns a true if installed|
 
 
-# Install
+## Install
 | `synapmc:repo(name):install()` |
 |-----------|
 `script(name,save path)`
