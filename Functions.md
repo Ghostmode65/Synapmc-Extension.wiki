@@ -1,14 +1,14 @@
 ## Tcp
 |  `synapmc:port(<name or ip>)` | Info |
 |-----------------|-----------|
-`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected clients.
+`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected server.
 `log(message <string>) ` |  Short for `send("log", message)`.
 `sendRaw(json)` | Sends a Json string
-`isConnected()` | Returns `true` if at least one client is connected.
-`clientInfo()` | Sends Client info to connected programs.
-`screenshot(name, resolution, x, y, width, height)`
+`isConnected()` | Returns `true` if at least one server is connected.
+`clientInfo()` | Sends Client info to a server.
+`screenshot(name, resolution, x, y, width, height)` | Sends an image to connected servers 
 
-`synapmc:port(nil)` sends to all connected clients.
+`synapmc:port(nil)` sends to all connected servers.
 
 ## Repository
 | `synapmc:repo(`<repo name/null>)` | Info |
