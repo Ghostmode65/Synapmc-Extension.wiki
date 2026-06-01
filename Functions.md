@@ -13,7 +13,7 @@
 ## Repository
 | `synapmc:repo(`<repo name/null>)` | Info |
 |-----------|------|
-`add(url <string to raw manifest> ,overwrite)` | Add a repo |
+`add(<url to raw manifest> ,overwrite)` | Add a repo |
 `addAll(urls)` | Add multiply repos |
 `remove(name)` | Uninstall a script |
 `list()` | List all scripts from a repo or in repo(name) as map with manifests values|
