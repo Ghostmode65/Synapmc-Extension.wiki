@@ -17,7 +17,7 @@ Filter by server name, language, jsmacros's version and each category (Macro ,AP
 Easily create or edit manifest to share your own scripts with others. <br>
 Manifest support discord and donate links to gain a cult following and support.<br>
 
-Synapmc also has built in functions for easy support and dependency support right from your code. 
+Synapmc also has built in functions for easy support and dependencies right from your code. 
 - Add repos
 - Install files
 - Execute on game launch
