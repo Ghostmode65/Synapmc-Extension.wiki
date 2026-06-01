@@ -1,6 +1,6 @@
 ## No scripting knowledge required
-Explore what other people are making and easily try it out. 
-Search bar. <br>
+Explore what other people are making and easily try it out. <br>
+Search bar to find scripts. <br>
 All files are one Click Installs:<br>
 - Mods
 - Programs / exe
