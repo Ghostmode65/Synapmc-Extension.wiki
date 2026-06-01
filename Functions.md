@@ -48,7 +48,7 @@ Default tags:
 | `synapmc:tag()` |
 |-----------|
 `list()` |
-`add(<name> , dir)` |
+`add(name, dir)` |
 `remove(<name>)` |
 `toString("@mods/example.jar")` or `toString("@mod")` to get absolute path| 
 
