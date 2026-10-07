@@ -52,4 +52,5 @@ The Client may send these at any time:
 | `{"type":"auth","status":"ok"}` | Right after a successful auth |
 | `{"type":"log","message":"..."}` | `synapmc:port():log(msg)` |
 | `{"type":"<custom>","message":"..."}` |`synapmc:port():send(type, msg)` |
-| `{"type":"error","message":"..."}` | A script error or custom log from you |
+| `{"type":"ScriptError","lines","message":"..."}` | A script error or custom log from you |
+
