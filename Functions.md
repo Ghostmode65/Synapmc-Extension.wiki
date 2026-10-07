@@ -57,7 +57,7 @@
 `remove(<name>)` |
 `toString("@mods/example.jar")` or `toString("@mod")` to get absolute path| 
 
-### Default tags:
+### Default tags
 | Tag | Path |
 |-----|------|
 | `@library` | `.jsMacros/scripts/library` |
