@@ -1,12 +1,13 @@
 ## SynapMc Settings
 
-| Name | Value type |  |
+| Setting | Info |
 | --- | --- |
 | `Auto-execute` | Auto-execute scripts from `scripts/auto-execute/` at game startup. |
 | `Silence Logs` | Stops printing synapmc logs to console |
 | `Download Cap` | Prevents downloading excessively large files |
 
-###Tpc
+### Tpc
+| Setting | Info |
 | --- | --- |
 | `Enable Tcp Bridge`|Broadcast your game to outside applications |
 | `Port` | |
