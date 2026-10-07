@@ -7,6 +7,7 @@
 | `saveConfig(name, value)` |  |
 | `getJsConfig()` | For getting JsMacro's settings |
 | `saveJsConfig(name, value)`  | |
+| `openEditor(file, line)` |  Opens a file in the ingame editor. |
 
 
 ## Tcp
@@ -37,8 +38,8 @@
 
 **Returns** absolute path on success, `null` on failure.
 
-## Client
 
+## Client
 | `SClient:`  | Info |
 | --- | --- |
 | `getOS()` | Returns `windows`, `linux`, `mac` |
@@ -46,9 +47,9 @@
 | `isFullscreen()`  | |
 | `toggleFullscreen(enable)` | Doesn't always work yet |
 
+**Not sure if the name SClient will stay.
 
 ## Tags
-
 | `Tag()` |
 |-----------|
 `list()` |
@@ -65,9 +66,3 @@
 | `@mods` | game directory + `/mods` |
 | `@mod` | Alias of `@mods` |
 | `@desktop` | |
-
-## Extra 
-
-| Method | Info |
-|-----------------|-----------|
-| `SEditor.open(file, line)` |  Opens a file in the ingame editor. |
