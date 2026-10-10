@@ -1,4 +1,4 @@
-## synapmc
+# synapmc
 |  `synapmc:` | Info |
 | --- | --- |
 | `roaming()` | Returns absolute path to `appdata/roaming/.jsmacros/` folder where synapmc saves and pulls data|
@@ -55,3 +55,52 @@
 | `@mods` | game directory + `/mods` |
 | `@mod` | Alias of `@mods` |
 | `@desktop` | |
+
+# Jsmacros
+
+## Client
+| `Client:`  | Info |
+| --- | --- |
+| `getOS()` | Returns `windows`, `linux`, `mac` |
+| `jsVersion()` | Returns `legacy`, `community` or `reload` |
+| `isFullscreen()`  | |
+| `toggleFullscreen(enable)` | Doesn't always work yet |
+
+
+## Textures
+`ItemStackHelper` and `ItemStack` now have `getTexture()`
+| `getTexture()` | Info |
+| --- | --- |
+| `getIdentifiers()` | Returns a list of identifiers 
+| `export()` | Exports available files from the resource pack into `.jsmacros/assets/textures/assets/<namespace>/...`. Returns list 
+| `replace(pngFile, optionalMcmetaFile)` | Replaces the `ItemStackHelper` or `ItemStack` with the new texture 
+| `revert()` | Restores native rendering 
+
+**Textures is highly subject to change
+
+
+## Scoreboard Event
+| `event:` | Info |
+| --- | --- |
+| `getText(line)` | Returns a TextHelper or `null` 
+| `getLines()` | Returns TextHelpers list, including title 
+| `setText(line, text)` | Replaces the line for that packet sent. Accepts a string or TextHelper 
+| `addLine(line, text)` | Inserts a new row 
+| `removeLine(line)` | Deletes an existing row 
+| `cancel()` | Cancels the packet from updating the scoreboard
+| `cancel(line or list)` |  Prevent only certain lines from updating
+
+## Tooltip Event
+Tooltip returns a read-only element, these methods are too return where they render on screen. Note they are constantly being rendered.
+
+| `event:` |
+| --- |
+`getX()`
+`getY()`
+`getWidth()`, 
+`getHeight()`
+`draw()`
+`element`
+
+Currently you can use event:draw(elements) instead of setOnInit. Future will be event:draw(draw2d). Possible to a align with a tooltip `box.alignVertically(event.element, "TopOnTop")` 
+
