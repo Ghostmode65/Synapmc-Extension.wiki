@@ -38,17 +38,6 @@
 
 **Returns** absolute path on success, `null` on failure.
 
-
-## Client
-| `SClient:`  | Info |
-| --- | --- |
-| `getOS()` | Returns `windows`, `linux`, `mac` |
-| `jsVersion()` | Returns `legacy`, `community` ,`reload` |
-| `isFullscreen()`  | |
-| `toggleFullscreen(enable)` | Doesn't always work yet |
-
-**Not sure if the name SClient will stay.
-
 ## Tags
 | `Tag()` |
 |-----------|
