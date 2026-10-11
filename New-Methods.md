@@ -91,7 +91,7 @@
 | `cancel(line or list)` |  Prevent only certain lines from updating
 
 ## Tooltip Event
-Tooltip returns a read-only element, these methods are too return where they render on screen. Note they are constantly being rendered.
+Tooltip returns a read-only element, these methods are too return where they render on screen. Note they are constantly being rendered. Make sure event is joined else it will complain.
 
 | `event:` |
 | --- |
