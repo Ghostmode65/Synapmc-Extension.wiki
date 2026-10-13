@@ -11,7 +11,7 @@ To access the Repository Dashboard (Package Manager) open `Jsmacros → Click Re
 
 # Creating a SynapMc Repo
 
-
+In repository browser, turn on creator mode to get access to `Create Manifest` to easily setup a manifest to share your own scripts.
 
 ## Manifest
 
