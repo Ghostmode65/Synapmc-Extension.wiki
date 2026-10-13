@@ -97,7 +97,7 @@ Tooltip returns a read-only element, these methods are too return where they ren
 | --- |
 `getX()`
 `getY()`
-`getWidth()`, 
+`getWidth()` 
 `getHeight()`
 `draw()`
 `element`
