@@ -1,4 +1,5 @@
 ## Snippets
+Often there is useful but similar snippets of code to paste, this just makes it less repetitive. Code once and paste forever.  
 
 Operations | Info
 |---------|-----|
