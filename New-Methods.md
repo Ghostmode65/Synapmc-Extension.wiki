@@ -62,7 +62,7 @@
 | `Client:`  | Info |
 | --- | --- |
 | `getOS()` | Returns `windows`, `linux`, `mac` |
-| `jsVersion()` | Returns `legacy`, `community` or `reload` |
+| `jsEdition` | Returns `legacy`, `community` or `reload` |
 | `isFullscreen()`  | |
 | `toggleFullscreen(enable)` | Doesn't always work yet |
 
@@ -102,5 +102,5 @@ Tooltip returns a read-only element, these methods are too return where they ren
 `draw()`
 `element`
 
-Currently you can use event:draw(elements) instead of setOnInit. Future will be event:draw(draw2d). Possible to a align with a tooltip `box.alignVertically(event.element, "TopOnTop")` 
+Use event:setOnInt(Draw2D) to add draws right onto the the screen with tooltip. setOnInt will constantly re-render the draw. Possible to align with `box.alignVertically(event.element, "TopOnTop")` 
 
