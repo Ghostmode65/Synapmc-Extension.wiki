@@ -6,6 +6,8 @@
 | `Silence Logs` | Stops printing synapmc logs to console |
 | `Download Cap` | Prevents downloading excessively large files |
 | `Chat Say` | If disabled will prevent jsmacros from sending text unless its a command (Chat.log unaffected)
+| Mini Errors | Set a max amount of characters to display before error messages are condensed. 0 = Infinite
+
 
 ### Tpc
 | Setting | Info |
