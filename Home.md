@@ -1,6 +1,6 @@
 ## User Stuff <br>
-- [Installing](https://github.com/Ghostmode65/Synapmc-Extension/wiki/Getting-Started) <br>
-- [Settings](https://github.com/Ghostmode65/Synapmc-Extension/wiki/Settings)<br>
+[Installing](https://github.com/Ghostmode65/Synapmc-Extension/wiki/Getting-Started) <br>
+[Settings](https://github.com/Ghostmode65/Synapmc-Extension/wiki/Settings)<br>
 
 ## Main Developer Stuff
 [Main Documentation](https://github.com/Ghostmode65/Synapmc-Extension/wiki/New-Methods) <br>
