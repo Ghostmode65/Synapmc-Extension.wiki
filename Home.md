@@ -10,3 +10,8 @@
 ## Extra Developer Stuff
 [Repository](https://github.com/Ghostmode65/Synapmc-Extension/wiki/Repository) <br>
 [Ports](https://github.com/Ghostmode65/Synapmc-Extension/wiki/Connecting-To-a-Port) <br>
+
+
+## Disclaimer
+
+Any malicious jsmacros script can do the same amount of damage with or without synapmc. Though it is easier to code malicious scripts using synapmc due to the nature of the extension providing extra utility. The only reliable way to protect yourself from malicious scripts is to not run sketchy scripts from people you don't trust.
