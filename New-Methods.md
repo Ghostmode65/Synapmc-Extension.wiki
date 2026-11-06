@@ -1,14 +1,20 @@
-# synapmc
-|  `synapmc:` | Info |
-| --- | --- |
-| `roaming()` | Returns absolute path to `appdata/roaming/.jsmacros/` folder where synapmc saves and pulls data|
-| `closeAllContexts(boolean)` | Closes active JsMacros contexts. Pass true to keep the current script running|
-| `getConfig()` | For getting synapmc's settings. |
-| `saveConfig(name, value)` |  |
-| `getJsConfig()` | For getting JsMacro's settings |
-| `saveJsConfig(name, value)`  | |
-| `openEditor(file, line)` |  Opens a file in the ingame editor. |
 
+Legand
+| --- |
+`?` = optional 
+
+# synapmc
+|  `synapmc:`  | Info | Return
+| --- | --- |---|
+| `roaming()` | Returns absolute path to `appdata/roaming/.jsmacros/` folder where synapmc saves and pulls data|  String |
+| `closeAllContexts(boolean?)` |  Closes active JsMacros contexts. Pass true to keep the current script running| null |
+| `getConfig()` | For getting synapmc's settings. |  list |
+| `saveConfig(name, value)` | |  null |
+| `getJsConfig()` |  For getting JsMacro's settings | List |
+| `saveJsConfig(name, value)`  | |  null | 
+| `openEditor(file, line)` |Opens a file in the ingame editor. |  null | 
+
+**Most are subject to be moved.
 
 ## Tcp
 |  `synapmc:port(<name or ip>)` | Info |
