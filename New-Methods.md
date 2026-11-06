@@ -17,15 +17,15 @@ Legand
 **Most are subject to be moved.
 
 ## Tcp
-|  `synapmc:port(<name or ip>)` | Info |
-|-----------------|-----------|
-`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected applications.
-`log(message <string>) ` |  Short for `send("log", message)`.
-`sendRaw(json)` | Sends a Json string
-`isConnected()` | Returns `true` if at least one application is connected.
-`clientInfo()` | Sends Client info to applications.
-`screenshot(name, resolution, x, y, width, height)` | Sends an image to connected applications
-`error(filename, lines, message)`| Sends a `ScriptError` message with the filename, list for lines and string.
+|  `synapmc:port(<name or ip>)` | Info |  Return
+|-----------------|-----------|----|
+`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected applications. | null |
+`log(message <string>) ` |  Short for `send("log", message)`. | null |
+`sendRaw(json)` | Sends a Json string| null | 
+`isConnected()` | Returns `true` if at least one application is connected. | Boolean
+`clientInfo()` | Sends Client info to applications. | null |
+`screenshot(name, resolution?, x?, y?, width?, height?)` | Sends an image to connected applications | Boolean |
+`error(filename, lines, message)`| Sends a `ScriptError` message with the filename, list for lines and string. | null |
 
 `synapmc:port(nil)` sends to all connected applications.
 
