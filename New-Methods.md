@@ -67,11 +67,10 @@ Legand
 ## Client
 | `Client:`  | Info |
 | --- | --- |
-| `getOS()` | Returns `windows`, `linux`, `mac` |
-| `jsEdition` | Returns `legacy`, `community` or `reload` |
-| `isFullscreen()`  | |
-| `toggleFullscreen(enable)` | Doesn't always work yet |
+| `getOS()` | returns `windows`, `linux`, `mac`  |
+| `jsEdition` |returns `legacy`, `community` or `reload` |
 
+**Will be moved into JsMacros
 
 ## Textures
 `ItemStackHelper` and `ItemStack` now have `getTexture()`
