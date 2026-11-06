@@ -7,25 +7,25 @@ Legand
 |  `synapmc:`  | Info | Return
 | --- | --- |---|
 | `roaming()` | Returns absolute path to `appdata/roaming/.jsmacros/` folder where synapmc saves and pulls data|  String |
-| `closeAllContexts(boolean?)` |  Closes active JsMacros contexts. Pass true to keep the current script running| null |
-| `getConfig()` | For getting synapmc's settings. |  list |
-| `saveConfig(name, value)` | |  null |
-| `getJsConfig()` |  For getting JsMacro's settings | list |
-| `saveJsConfig(name, value)`  | |  null | 
-| `openEditor(file, line)` |Opens a file in the ingame editor. |  null | 
+| `closeAllContexts(boolean?)` |  Closes active JsMacros contexts. Pass true to keep the current script running|  |
+| `getConfig()` | For getting synapmc's settings. |  List |
+| `saveConfig(name, value)` | |   |
+| `getJsConfig()` |  For getting JsMacro's settings | List |
+| `saveJsConfig(name, value)`  | |   | 
+| `openEditor(file, line)` |Opens a file in the ingame editor. |   | 
 
 **Most are subject to be moved.
 
 ## Tcp
 |  `synapmc:port(<name or ip>)` | Info |  Return
 |-----------------|-----------|----|
-`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected applications. | null |
-`log(message <string>) ` |  Short for `send("log", message)`. | null |
-`sendRaw(json)` | Sends a Json string| null | 
+`send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected applications. |  |
+`log(message <string>) ` |  Short for `send("log", message)`. |  |
+`sendRaw(json)` | Sends a Json string|  | 
 `isConnected()` | Returns `true` if at least one application is connected. | Boolean
-`clientInfo()` | Sends Client info to applications. | null |
+`clientInfo()` | Sends Client info to applications. |  |
 `screenshot(name, resolution?, x?, y?, width?, height?)` | Sends an image to connected applications | Boolean |
-`error(filename, lines, message)`| Sends a `ScriptError` message with the filename, list for lines and string. | null |
+`error(filename, lines, message)`| Sends a `ScriptError` message with the filename, list for lines and string. |  |
 
 `synapmc:port(nil)` sends to all connected applications.
 
