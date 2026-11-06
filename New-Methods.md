@@ -10,7 +10,7 @@ Legand
 | `closeAllContexts(boolean?)` |  Closes active JsMacros contexts. Pass true to keep the current script running| null |
 | `getConfig()` | For getting synapmc's settings. |  list |
 | `saveConfig(name, value)` | |  null |
-| `getJsConfig()` |  For getting JsMacro's settings | List |
+| `getJsConfig()` |  For getting JsMacro's settings | list |
 | `saveJsConfig(name, value)`  | |  null | 
 | `openEditor(file, line)` |Opens a file in the ingame editor. |  null | 
 
