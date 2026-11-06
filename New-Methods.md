@@ -12,12 +12,12 @@ Legand
 | `saveConfig(name, value)` | |   |
 | `getJsConfig()` |  For getting JsMacro's settings | List |
 | `saveJsConfig(name, value)`  | |   | 
-| `openEditor(file, line)` |Opens a file in the ingame editor. |   | 
+| `openEditor(file, line?)` |Opens a file in the ingame editor. |   | 
 
 **Most are subject to be moved.
 
 ## Tcp
-|  `synapmc:port(<name or ip>)` | Info |  Return
+|  `synapmc:port(name or ip?)` | Info |  Return
 |-----------------|-----------|----|
 `send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected applications. |  |
 `log(message <string>) ` |  Short for `send("log", message)`. |  |
