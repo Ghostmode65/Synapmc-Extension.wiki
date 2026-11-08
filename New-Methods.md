@@ -1,7 +1,7 @@
 
-Legand
-| --- |
-`?` = optional 
+Legand | description
+|---| ---|
+`?`| optional overload
 
 # synapmc
 |  `synapmc:`  | Info | Return
