@@ -105,7 +105,7 @@ Tooltip returns a read-only element, these methods are too return where they ren
 `getY()`
 `getWidth()` 
 `getHeight()`
-`draw({draw})`
+`draw({elements})`
 `element`
 
 Use event:setOnInt(Draw2D) to add draws right onto the the screen with tooltip. setOnInt will constantly re-render the draw. Possible to align with `box.alignVertically(event.element, "TopOnTop")` 
