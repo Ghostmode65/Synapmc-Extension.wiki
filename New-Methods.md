@@ -1,6 +1,7 @@
 Legend | Description
 |---| ---|
-`?`| optional overload
+`?`| Optional overload |
+`[]` | Table |
 
 # synapmc
 |  `synapmc:`  | Info | Return
