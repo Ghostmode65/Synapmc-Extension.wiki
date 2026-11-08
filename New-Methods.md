@@ -66,10 +66,10 @@ Legend | Description
 # Jsmacros
 
 ## Client
-| `Client:`  | Info |
+| `Client:`  | Return |
 | --- | --- |
-| `getOS()` | returns `windows`, `linux`, `mac`  |
-| `jsEdition` |returns `legacy`, `community` or `reload` |
+| `getOS()` |  `windows`, `linux` or `mac`  |
+| `jsEdition` | `legacy`, `community` or `reload` |
 
 **Will be moved into JsMacros
 
