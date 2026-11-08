@@ -30,7 +30,7 @@ Legend | Description
 
 
 ## Downloads
-| `synapmc:download(url,overwrite)` | Save Directory 
+| `synapmc:download(url,overwrite?)` | Save Directory 
 |-----------------|------------|
 | `mod()` | `.minecraft/mods/` 
 | `extension()` |  extension directory 
