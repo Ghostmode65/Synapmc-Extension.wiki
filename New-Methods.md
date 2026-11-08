@@ -2,6 +2,7 @@ Legend | Description
 |---| ---|
 `?`| Optional overload |
 `[]` | Table |
+`{}` | Either object or table |
 
 # synapmc
 |  `synapmc:`  | Info | Return
@@ -25,7 +26,7 @@ Legend | Description
 `isConnected()` | Returns `true` if at least one application is connected. | Boolean
 `clientInfo()` | Sends Client info to applications. |  |
 `screenshot(name, resolution?, x?, y?, width?, height?)` | Sends an image to connected applications | Boolean |
-`error(filename, lines, message)`| Sends a `ScriptError` message with the filename, list for lines and string. |  |
+`error(filename, [lines], message)`| Sends a `ScriptError` message with the filename, list for lines and string. |  |
 
 `synapmc:port(nil)` sends to all connected applications.
 
@@ -93,7 +94,7 @@ Legend | Description
 | `addLine(line, text)` | Inserts a new row 
 | `removeLine(line)` | Deletes an existing row 
 | `cancel()` | Cancels the packet from updating the scoreboard
-| `cancel(line or list)` |  Prevent only certain lines from updating
+| `cancel({line})` |  Prevent only certain lines from updating
 
 ## Tooltip Event
 Tooltip returns a read-only element, these methods are too return where they render on screen. Note they are constantly being rendered. Make sure event is joined else it will complain.
