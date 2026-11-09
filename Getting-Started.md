@@ -1,5 +1,5 @@
 # Installing
-Download the [Jar](https://github.com/Ghostmode65/Synapcmc-Extension/releases/) for your verison of jsmacros from releases place it your mod folder.
+Download the [Jar](https://github.com/Ghostmode65/Synapcmc-Extension/releases/) for your verison of jsmacros from releases and place it your mod folder.
 
 ## Requirements 
 Fabric mod loader. <br>
