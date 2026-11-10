@@ -46,6 +46,7 @@ Legend | Description
 **Returns** absolute path on success, `null` on failure.
 
 ## Tags
+**Likely to be removed
 | `Tag()` |
 |-----------|
 `list()` |
@@ -62,8 +63,6 @@ Legend | Description
 | `@mods` | game directory + `/mods` |
 | `@mod` | Alias of `@mods` |
 | `@desktop` | |
-
-**Likely to be removed
 
 # Jsmacros
 
