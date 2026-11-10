@@ -63,6 +63,8 @@ Legend | Description
 | `@mod` | Alias of `@mods` |
 | `@desktop` | |
 
+**Likely to be removed
+
 # Jsmacros
 
 ## Client
