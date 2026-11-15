@@ -45,26 +45,15 @@ Legend | Description
 
 **Returns** absolute path on success, `null` on failure.
 
-## Tags
-**Likely to be removed
-| `Tag()` |
-|-----------|
-`list()` |
-`add(name, dir)` |
-`remove(<name>)` |
-`toString("@mods/example.jar")` or `toString("@mod")` to get absolute path| 
-
-### Default tags
-| Tag | Path |
-|-----|------|
-| `@library` | `.jsMacros/scripts/library` |
-| `@macros` | `.jsMacros/scripts/macros` |
-| `@minecraft` | game directory |
-| `@mods` | game directory + `/mods` |
-| `@mod` | Alias of `@mods` |
-| `@desktop` | |
 
 # Jsmacros
+
+##Hud
+
+`textHelper` | Info
+|--------------|------------|
+| `.getClickEvent()` | returns action type as `.action` and its corresponding value as one of the following: `.command` , `.path` , `.url` , `.page`, `.value`. Likely to be changed it so its just `.value` for all 5 types
+
 
 ## Client
 | `Client:`  | Return |
@@ -74,16 +63,6 @@ Legend | Description
 
 **Will be moved into JsMacros
 
-## Textures
-`ItemStackHelper` and `ItemStack` now have `getTexture()`
-| `getTexture()` | Info |
-| --- | --- |
-| `getIdentifiers()` | Returns a list of identifiers 
-| `export()` | Exports available files from the resource pack into `.jsmacros/assets/textures/assets/<namespace>/...`. Returns list 
-| `replace(pngFile, optionalMcmetaFile)` | Replaces the `ItemStackHelper` or `ItemStack` with the new texture 
-| `revert()` | Restores native rendering 
-
-**Textures is highly subject to change
 
 
 ## Scoreboard Event
