@@ -18,5 +18,5 @@ end
 
 ## Script History
 Warning do not rely on this to save your scripts, this is a last resort.
-- In Editor next you can restore older versions of your scripts.
+- In Editor you can restore older versions.
 - Deleted scripts are stored in scripts/trash/ for 7 days.
