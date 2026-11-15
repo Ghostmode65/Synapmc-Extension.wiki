@@ -48,7 +48,7 @@ Legend | Description
 
 # Jsmacros
 
-##Hud
+## Hud
 
 `textHelper` | Info
 |--------------|------------|
