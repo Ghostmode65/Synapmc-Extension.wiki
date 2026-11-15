@@ -3,9 +3,10 @@ Often there is useful but similar snippets of code to paste, this just makes it 
 
 Operations | Info
 |---------|-----|
-`#indent` | If there is code before the snippet, the snippet will be pasted below the existing code on a new line.
+`#indent` at start| If there is code before the snippet, the snippet will be pasted below the existing code on a new line.
 `#mouse` | After pasting the text cursor will move here
-`#space` | If there is code after the snippet, the snippet will be pasted above the existing code on a new line.
+`#space` | Adds a space
+`#indent` at end|  If there is code after the snippet, the snippet will be pasted above the existing code on a new line.
 
 Example:
 ```
