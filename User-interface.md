@@ -6,7 +6,7 @@ Operations | Info
 `#indent` at start| If there is code before the snippet, the snippet will be pasted below the existing code on a new line.
 `#mouse` | After pasting the text cursor will move here
 `#space` | Adds a space
-`#indent` at end|  If there is code after the snippet, the snippet will be pasted after the existing code on a new line.
+`#indent` at end|  If there is code after the snippet, the snippet will be pasted above the existing code on a new line.
 
 Example:
 ```
