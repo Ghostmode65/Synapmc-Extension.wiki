@@ -1,10 +1,8 @@
-## Legacy Patches
+Small less-reliable patches for different Effected
 
-Small less-reliable patches for older versions
-
-### Scoreboard fix for Legacy 1.21 - 1.21.1
-| Method | Info |
-|---|---|
-| `World.getScoreboards().getText(line)` | Returns Texthelper from scorebaord, from line 0-15 | 
+### Methods
+| Method | Info | Edition
+|---|---| ---|
+| `World.getScoreboards().getText(line)` | Returns Texthelper from scorebaord, from line 0-15 | Legacy 1.21 - 1.21.1
 
 
