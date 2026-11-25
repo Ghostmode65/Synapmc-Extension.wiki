@@ -1,4 +1,4 @@
-Small less-reliable patches for different Edtions
+Small less-reliable patches for different Editions
 
 ### Methods
 | Method | Info | Edition
