@@ -64,7 +64,6 @@ Legend | Description
 | `getClickEvent()` | returns action type as `.action` and its corresponding value as one of the following: `.command` , `.path` , `.url` , `.page`, `.value`. Likely to be changed it so its just `.value` for all 5 types
 
 
-
 ## Client
 | `Client:`  | Return |
 | --- | --- |
@@ -95,6 +94,47 @@ Legend | Description
 | `getLines()` | `.top`, `.bottom`, `.left`, `.right` to access lines  |
 | `reAlign()` | Updates lines after the rectangle moves or resizes. |
 
+## JavaUtils
+
+`JavaUtils` | Info |
+| --- | --- |
+| `generateUUID()` | Returns a random UUID in the standard format |
+
+## Player
+
+| `inventory` | Info | Return
+| --- | --- |
+| `containerBoundingBox()` |  `.x`, `.y`, `.width`, `.height` | ContainerBounds |
+
+`itemStackHelper` | Info |
+| --- | --- |
+| `isDamaged(percentage)` | Returns true when the item is damageable and is below the supplied percentage.
+
+### [Custom Class]
+
+`villagerInventory` | Info |
+| --- | --- |
+| `findTrade(nameOrId, select)` | If `select` is true, selects the found offer|
+| `tradeHelper.canTrade()` |
+
+`recipeInventory` | Info |
+| --- | --- |
+| `getVanillaRecipes()` |
+| `getVanillaRecipe(id)`|
+
+## World
+
+`BlockPosHelper` | Info
+| --- | --- |
+| `blockPos.getCenter(yOffset?)` | Pos3D of the center of the block
+
+`EntityHelper` | Info
+| --- | --- |
+| `isMob()`  |
+| `isPassive()`|
+| `closestEntity(entityType, distance?)` | Similar to World:getEntities() |
+| `findGroundBlock(maxDistance)` | Finds the first block below the entity's feet. |
+
 ## Events 
 
 ### Scoreboard 
@@ -123,3 +163,9 @@ Tooltip returns a read-only element, these methods are too return where they ren
 Use event:setOnInt(Draw2D) to add draws right onto the the screen with tooltip. setOnInt will constantly re-render the draw. Possible to align with `box.alignVertically(event.element, "TopOnTop")` 
 
 # Changes
+
+Method | Info
+| --- |---|
+| `inventory.getSlotUnderMouse()` | returns `-1` when no slot is hovered or the inventory screen is closed rather then erroring|
+| `inventory.getContainerTitle()` | Returns TextHelper instead of string now |
+| `World.getCurrentServerAddress()` | `.address`, `.ip`, `.port`, and `.string` = (the original `hostname/IP:port` socket string) |
