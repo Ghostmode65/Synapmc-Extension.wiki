@@ -103,7 +103,7 @@ Legend | Description
 ## Player
 
 | `inventory` | Info | Return
-| --- | --- |
+| --- | --- | --- |
 | `containerBoundingBox()` |  `.x`, `.y`, `.width`, `.height` | ContainerBounds |
 
 `itemStackHelper` | Info |
