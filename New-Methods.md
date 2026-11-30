@@ -50,9 +50,19 @@ Legend | Description
 
 ## Chat
 
+ `Chat` | Info |
+| --- | --- |
+| `toText(text)` | Short for `Chat.createTextHelperFromString(text)` |
+| `getActionbar()` | Reads the last action bar message or null if one has yet to ever be sent |
+
+| `CommandManager` | Info |
+| --- | --- |
+| `isValidCommand(command)` |  Returns boolean if in command list |
+
 `textHelper` | Info
 |--------------|------------|
 | `getClickEvent()` | returns action type as `.action` and its corresponding value as one of the following: `.command` , `.path` , `.url` , `.page`, `.value`. Likely to be changed it so its just `.value` for all 5 types
+
 
 
 ## Client
@@ -63,9 +73,31 @@ Legend | Description
 
 **Will be moved into JsMacros
 
+## Hud
 
+`Draw3d` | Info | Return
+| --- | --- | --- |
+| `mergeCuboids()` | attempts to merges 3D boxes within a draw to improve performance. Call again after editing boxs | mergeCuboids
 
-## Scoreboard Event
+| `cyclingButton` | Info |
+| --- | --- |
+| `getLargestTextWidth()` | Returns the TextHelper with the largest width|
+
+| `RectHelper` | Info | Returns
+| --- | --- |--- |
+| `roundCorners(amount,[corners]?)` | individually select which corners to round with an array {1, 2 ,3 ,4}. Clockwise with corner 1 starting at top left. | |
+| `addBorder(color, alpha, thickness)` | Surrounds the rectangle in lines| BorderHelper
+
+### [Custom Class]
+
+| `BorderHelper` | Info |
+| --- | --- |
+| `getLines()` | `.top`, `.bottom`, `.left`, `.right` to access lines  |
+| `reAlign()` | Updates lines after the rectangle moves or resizes. |
+
+## Events 
+
+### Scoreboard 
 | `event:` | Info |
 | --- | --- |
 | `getText(line)` | Returns a TextHelper or `null` 
@@ -76,7 +108,7 @@ Legend | Description
 | `cancel()` | Cancels the packet from updating the scoreboard
 | `cancel({line})` |  Prevent only certain lines from updating
 
-## Tooltip Event
+### Tooltip Event
 Tooltip returns a read-only element, these methods are too return where they render on screen. Note they are constantly being rendered. Make sure event is joined else it will complain.
 
 | `event:` |
