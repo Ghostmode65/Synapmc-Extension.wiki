@@ -106,6 +106,8 @@ Legend | Description
 | --- | --- | --- |
 | `containerBoundingBox()` |  `.x`, `.y`, `.width`, `.height` | ContainerBounds |
 
+**x and y should be 0, to overlay over container. `addBox(0,0,ContainerBounds.width, ContainerBounds.height):align(center,center)` 
+
 `itemStackHelper` | Info |
 | --- | --- |
 | `isDamaged(percentage)` | Returns true when the item is damageable and is below the supplied percentage.
