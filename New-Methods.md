@@ -106,7 +106,7 @@ Legend | Description
 | --- | --- | --- |
 | `containerBoundingBox()` |  `.x`, `.y`, `.width`, `.height` | ContainerBounds |
 
-**x and y should be 0, to overlay over container. `addBox(0,0,ContainerBounds.width, ContainerBounds.height):align(center,center)` 
+`ContainerBounds:` x and y should be 0, to overlay over container. `addBox(0,0,ContainerBounds.width, ContainerBounds.height):align(center,center)` 
 
 `itemStackHelper` | Info |
 | --- | --- |
