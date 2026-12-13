@@ -9,6 +9,6 @@ Small less-reliable patches for different Editions
 | `surfaceBuilder.rotateToPlayer()` | No longer is flipped, would always face away from player. | Legacy
 | `surfaceBuilder.bindToEntity()` | Correctly follows the entity | Legacy , Reloaded
 | `surfaceBuilder.rotateCenter()` | Never actually rotates | All?
-| `surfaceBuilder:renderBack(true)`| not rendering backside
+| `surfaceBuilder.renderBack(true)`| not rendering backside
 | `TextBuilder.withCustomClickEvent()` | Adding multiply click events in the same message crashes | All?
 
