@@ -13,7 +13,7 @@ Legend | Description
 | `saveConfig(name, value)` | |   |
 | `getJsConfig()` |  For getting JsMacro's settings | List |
 | `saveJsConfig(name, value)`  | |   | 
-| `openEditor(file, line?)` |Opens a file in the ingame editor. |   | 
+| `version()` | Returns synapmc version | int  | 
 
 **Most are subject to be moved.
 
@@ -54,6 +54,7 @@ Legend | Description
 | --- | --- |
 | `toText(text)` | Short for `Chat.createTextHelperFromString(text)` |
 | `getActionbar()` | Reads the last action bar message or null if one has yet to ever be sent |
+| `copyToClipboard(string)` | Restored on community edition | 
 
 | CommandManager | Info |
 | --- | --- |
@@ -62,7 +63,7 @@ Legend | Description
 | textHelper | Info
 |--------------|------------|
 | `getClickEvent()` | returns action type as `.action` and its corresponding value as one of the following: `.command` , `.path` , `.url` , `.page`, `.value`. Likely to be changed it so its just `.value` for all 5 types
-
+| `withCustomClickEvent()`| now works on surfaceBuilder and Draw2Ds by right clicking |
 
 ## Client
 | Client:  | Return |
@@ -71,6 +72,13 @@ Legend | Description
 | `jsEdition` | `legacy`, `community` or `reload` |
 
 **Will be moved into JsMacros
+
+## JsMacros
+
+| JsMacros  | Return |
+| --- | --- |
+| `openEditor(file, line?)` |Opens a file in the ingame editor. |   | 
+| `.version` | Returns JsMacro's api version | 
 
 ## Hud
 
@@ -170,7 +178,7 @@ itemStackHelper | Info |
 | `isMob()`  |
 | `isPassive()`|
 | `closestEntity(entityType, distance?)` | Similar to World:getEntities() |
-| `findGroundBlock(maxDistance)` | Finds the first block below the entity's feet. |
+| `findGroundBlock(maxDistance?)` | Finds the first block below the entity's feet. |
 
 ## Events 
 
