@@ -119,6 +119,7 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 Draw3d | Info | Return
 | --- | --- | --- |
 | `mergeCuboids()` | attempts to merges 3D boxes within a draw to improve performance. Call again after editing boxs | mergeCuboids
+|`sphereBuilder()`|
 
 | `cyclingButton` | Info |
 | --- | --- |
@@ -135,6 +136,23 @@ Draw3d | Info | Return
 | --- | --- |
 | `getLines()` | `.top`, `.bottom`, `.left`, `.right` to access lines  |
 | `reAlign()` | Updates lines after the rectangle moves or resizes. |
+
+| sphereBuilder | Info |
+| --- | --- |
+| `setBlock(blockpos) `|
+| `setRadius() `|
+| `offset(x,y,z) `|
+| `setColor(color,alpha) `|
+| `setFillColor(color, alpha) `|
+| `cull(Boolean) `| render behind blocks
+| `fillSphere(Boolean) `| hightlight inner part of the Sphere 
+|Types| |
+| `doCircle(Boolean)' | renders as a 2d circle instead of 2d
+| `doCylinder(Boolean,height) `|
+| `doSphere(Boolean)`|
+| `setSmooth(Boolean)`| blocky or straight
+| `build() `|
+| `buildAndAdd() `|
 
 ## JavaUtils
 
