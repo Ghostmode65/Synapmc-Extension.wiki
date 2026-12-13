@@ -88,15 +88,15 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 
 | Alias | Alignment |
 | --- | --- |
-| `left` | `leftOnLeft` |
-| `leftSide` | `rightOnLeft` |
-| `right` | `rightOnRight` |
-| `rightSide` | `leftOnRight` |
-| `center` | `centerOnCenter` |
-| `top` | `topOnTop` |
-| `above` | `bottomOnTop` |
-| `bottom` | `bottomOnBottom` |
-| `under` | `topOnBottom` |
+| left | leftOnLeft |
+| leftSide | rightOnLeft |
+| right | rightOnRight |
+| rightSide | leftOnRight |
+| center | centerOnCenter |
+| top | topOnTop |
+| above | bottomOnTop |
+| bottom | bottomOnBottom |
+| under | topOnBottom |
 
 | `ClickableWidgetHelper` | Info |
 | --- | --- |
