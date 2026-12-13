@@ -91,6 +91,8 @@ Legend | Description
 | `jointAlign(parentX, xAlignment, xOffset?, parentY, yAlignment, yOffset?)`| Aligns the element's X and Y to separate parents. |
 | `stackVertical({elements}, alignment, padding)` | Places elements into an array starting from the parent |
 | `stackHorizontal({elements}, alignment, padding)` | Places elements into an array starting from the parent |
+| `stackY([elements], alignment, padding)`| aliases stackVertical.
+| `object:stackX([elements], alignment, padding)` | aliases stackHorizontal.
 
 More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnTop`, `25%On75%`, etc, as well as these aliases.
 
@@ -115,6 +117,9 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 |`scaleToText(padding?)` | Sets button width to TextHelper width with padding on each side. Cycling buttons measure the widest string from the table |
 | `getLargestTextWidth()` | Returns the TextHelper with the largest width|
 
+`Screen`
+|`addKeybindButton`|
+|`addScrollingFrame(x, y, width, height, color, alpha)`|
 
 Draw3d | Info | Return
 | --- | --- | --- |
@@ -137,6 +142,10 @@ Draw3d | Info | Return
 | `getLines()` | `.top`, `.bottom`, `.left`, `.right` to access lines  |
 | `reAlign()` | Updates lines after the rectangle moves or resizes. |
 
+| KeybindButton | Info |
+| --- | --- |
+`setKey(keybind)` | |
+
 | sphereBuilder | Info |
 | --- | --- |
 | `setBlock(blockpos) `|
@@ -153,6 +162,45 @@ Draw3d | Info | Return
 | `setSmooth(Boolean)`| blocky or straight
 | `build() `|
 | `buildAndAdd() `|
+
+
+| `addScrollingFrame(x, y, width, height, color, alpha)` | Info | Return
+|------|--------|
+| `getFrame()` | 
+| `getScrollBar()` |
+| `setZIndex(value)`|
+| `setCanvasSize(height)` | If your want more scroll edit this.
+| `getCanvasSize()` |
+| `setScroll(amount)` | go up and down the page.
+| `getScroll()` |  how far down the canvas you’re viewing.
+| `remove()` |
+
+
+| `ScrollRect` | Info 
+|------|--------|
+| `setPos(x, y)`|
+| `setSize(width, height)`|
+| `setColor(color, alpha)`|
+| `setBorder(enabled, color, thickness)`|
+| `roundCorners(radius,[corners]?)`|
+| `setVisible(enabled)`|
+| `getX()`|
+| `getY()`|
+| `getHeight()`|
+| `getWidth()`|
+
+
+| `ScrollBar` | Info 
+|------|--------| 
+| `setColor(color, alpha)`|
+| `setWidth(width)`|
+| `offset(x, y)`|
+| `setFillColor(color, alpha)`|
+| `addSeparator(color, alpha, thickness)`|
+| `roundCorners([radius])`|
+| `flipPosition()`|
+| `getPosition()`| (`"left"`/`"right"`)|
+| `getWidth()` |
 
 ## JavaUtils
 
