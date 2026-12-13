@@ -74,6 +74,40 @@ Legend | Description
 
 ## Hud
 
+| `Hud` | Info | Return
+| --- | --- | --- |
+| `getScaledWidth()` + `getScaledHeight()`  | Window/Guiscale factor | int |
+
+| alignable | Info |
+| --- | --- |
+| `jointAlign(parentX, xAlignment, xOffset?, parentY, yAlignment, yOffset?)`| Aligns the element's X and Y to separate parents. |
+| `stackVertical({elements}, alignment, padding)` | Places elements into an array starting from the parent |
+| `stackHorizontal({elements}, alignment, padding)` | Places elements into an array starting from the parent |
+
+More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnTop`, `25%On75%`, etc, as well as these aliases.
+
+| Alias | Alignment |
+| --- | --- |
+| `left` | `leftOnLeft` |
+| `leftSide` | `rightOnLeft` |
+| `right` | `rightOnRight` |
+| `rightSide` | `leftOnRight` |
+| `center` | `centerOnCenter` |
+| `top` | `topOnTop` |
+| `above` | `bottomOnTop` |
+| `bottom` | `bottomOnBottom` |
+| `under` | `topOnBottom` |
+
+| `ClickableWidgetHelper` | Info |
+| --- | --- |
+| `scaleToText(padding?)` | Sets button width to TextHelper width with padding on each side. |
+
+| `CyclingButtonWidgetHelper` | Info |
+| --- | --- |
+|`scaleToText(padding?)` | Sets button width to TextHelper width with padding on each side. Cycling buttons measure the widest string from the table |
+| `getLargestTextWidth()` | Returns the TextHelper with the largest width|
+
+
 `Draw3d` | Info | Return
 | --- | --- | --- |
 | `mergeCuboids()` | attempts to merges 3D boxes within a draw to improve performance. Call again after editing boxs | mergeCuboids
