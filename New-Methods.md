@@ -176,7 +176,7 @@ Draw3d | Info | Return
 | `remove()` |
 
 
-| `ScrollRect` | Info 
+| `ScrollRect` | 
 |------|--------|
 | `setPos(x, y)`|
 | `setSize(width, height)`|
