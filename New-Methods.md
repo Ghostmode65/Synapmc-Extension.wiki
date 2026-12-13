@@ -156,7 +156,7 @@ Draw3d | Info | Return
 | `cull(Boolean) `| render behind blocks
 | `fillSphere(Boolean) `| hightlight inner part of the Sphere 
 |Types| |
-| `doCircle(Boolean)' | renders as a 2d circle instead of 2d
+| `doCircle(Boolean)` | renders as a 2d circle instead of 2d
 | `doCylinder(Boolean,height) `|
 | `doSphere(Boolean)`|
 | `setSmooth(Boolean)`| blocky or straight
@@ -164,7 +164,7 @@ Draw3d | Info | Return
 | `buildAndAdd() `|
 
 
-| `addScrollingFrame(x, y, width, height, color, alpha)` | Info | Return
+| `addScrollingFrame(x, y, width, height, color, alpha)` | Info 
 |------|--------|
 | `getFrame()` | 
 | `getScrollBar()` |
