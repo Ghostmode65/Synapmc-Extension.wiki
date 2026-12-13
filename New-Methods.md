@@ -177,7 +177,7 @@ Draw3d | Info | Return
 
 
 | `ScrollRect` | 
-|------|--------|
+|------|
 | `setPos(x, y)`|
 | `setSize(width, height)`|
 | `setColor(color, alpha)`|
