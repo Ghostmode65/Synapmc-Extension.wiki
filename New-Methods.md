@@ -5,7 +5,7 @@ Legend | Description
 `{}` | Either object or table |
 
 # synapmc
-|  `synapmc:`  | Info | Return
+|  synapmc:  | Info | Return
 | --- | --- |---|
 | `roaming()` | Returns absolute path to `appdata/roaming/.jsmacros/` folder where synapmc saves and pulls data|  String |
 | `closeAllContexts(boolean?)` |  Closes active JsMacros contexts. Pass true to keep the current script running|  |
@@ -18,7 +18,7 @@ Legend | Description
 **Most are subject to be moved.
 
 ## Tcp
-|  `synapmc:port(name or ip?)` | Info |  Return
+|  synapmc:port(name or ip?) | Info |  Return
 |-----------------|-----------|----|
 `send(type <string> , message <string>)` | Sends `{"type": "<type>", "message": "<message>"}` to connected applications. |  |
 `log(message <string>) ` |  Short for `send("log", message)`. |  |
@@ -32,7 +32,7 @@ Legend | Description
 
 
 ## Downloads
-| `synapmc:download(url,overwrite?)` | Save Directory 
+| synapmc:download(url,overwrite?) | Save Directory 
 |-----------------|------------|
 | `mod()` | `.minecraft/mods/` 
 | `extension()` |  extension directory 
@@ -50,22 +50,22 @@ Legend | Description
 
 ## Chat
 
- `Chat` | Info |
+ Chat | Info |
 | --- | --- |
 | `toText(text)` | Short for `Chat.createTextHelperFromString(text)` |
 | `getActionbar()` | Reads the last action bar message or null if one has yet to ever be sent |
 
-| `CommandManager` | Info |
+| CommandManager | Info |
 | --- | --- |
 | `isValidCommand(command)` |  Returns boolean if in command list |
 
-`textHelper` | Info
+| textHelper | Info
 |--------------|------------|
 | `getClickEvent()` | returns action type as `.action` and its corresponding value as one of the following: `.command` , `.path` , `.url` , `.page`, `.value`. Likely to be changed it so its just `.value` for all 5 types
 
 
 ## Client
-| `Client:`  | Return |
+| Client:  | Return |
 | --- | --- |
 | `getOS()` |  `windows`, `linux` or `mac`  |
 | `jsEdition` | `legacy`, `community` or `reload` |
@@ -74,7 +74,7 @@ Legend | Description
 
 ## Hud
 
-| `Hud` | Info | Return
+| Hud | Info | Return
 | --- | --- | --- |
 | `getScaledWidth()` + `getScaledHeight()`  | Window/Guiscale factor | int |
 
@@ -98,17 +98,17 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 | bottom | bottomOnBottom |
 | under | topOnBottom |
 
-| `ClickableWidgetHelper` | Info |
+| ClickableWidgetHelper | Info |
 | --- | --- |
 | `scaleToText(padding?)` | Sets button width to TextHelper width with padding on each side. |
 
-| `CyclingButtonWidgetHelper` | Info |
+| CyclingButtonWidgetHelper | Info |
 | --- | --- |
 |`scaleToText(padding?)` | Sets button width to TextHelper width with padding on each side. Cycling buttons measure the widest string from the table |
 | `getLargestTextWidth()` | Returns the TextHelper with the largest width|
 
 
-`Draw3d` | Info | Return
+Draw3d | Info | Return
 | --- | --- | --- |
 | `mergeCuboids()` | attempts to merges 3D boxes within a draw to improve performance. Call again after editing boxs | mergeCuboids
 
@@ -123,45 +123,45 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 
 ### [Custom Class]
 
-| `BorderHelper` | Info |
+| BorderHelper | Info |
 | --- | --- |
 | `getLines()` | `.top`, `.bottom`, `.left`, `.right` to access lines  |
 | `reAlign()` | Updates lines after the rectangle moves or resizes. |
 
 ## JavaUtils
 
-`JavaUtils` | Info |
+JavaUtils | Info |
 | --- | --- |
 | `generateUUID()` | Returns a random UUID in the standard format |
 
 ## Player
 
-| `inventory` | Info | Return
+| inventory | Info | Return
 | --- | --- | --- |
 | `containerBoundingBox()` |  `.x`, `.y`, `.width`, `.height` | ContainerBounds |
 
 `ContainerBounds:` x and y should be 0, to overlay over container. <br>
 `addBox(0,0,ContainerBounds.width, ContainerBounds.height):align(center,center)` 
 
-`itemStackHelper` | Info |
+itemStackHelper | Info |
 | --- | --- |
 | `isDamaged(percentage)` | Returns true when the item is damageable and is below the supplied percentage.
 
 ### [Custom Class]
 
-`villagerInventory` | Info |
+| villagerInventory | Info |
 | --- | --- |
 | `findTrade(nameOrId, select)` | If `select` is true, selects the found offer|
 | `tradeHelper.canTrade()` |
 
-`recipeInventory` | Info |
+| recipeInventory | Info |
 | --- | --- |
 | `getVanillaRecipes()` |
 | `getVanillaRecipe(id)`|
 
 ## World
 
-`BlockPosHelper` | Info
+| BlockPosHelper | Info
 | --- | --- |
 | `blockPos.getCenter(yOffset?)` | Pos3D of the center of the block
 
@@ -175,7 +175,7 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 ## Events 
 
 ### Scoreboard 
-| `event:` | Info |
+| event: | Info |
 | --- | --- |
 | `getText(line)` | Returns a TextHelper or `null` 
 | `getLines()` | Returns TextHelpers list, including title 
@@ -188,7 +188,7 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 ### Tooltip Event
 Tooltip returns a read-only element, these methods are too return where they render on screen. Note they are constantly being rendered. Make sure event is joined else it will complain.
 
-| `event:` |
+| event: |
 | --- |
 `getX()`
 `getY()`
