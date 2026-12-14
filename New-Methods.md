@@ -121,6 +121,10 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 |`addKeybindButton`|
 |`addScrollingFrame(x, y, width, height, color, alpha)`|
 
+Draw2d | Info | Return
+| --- | --- | --- |
+`rotate(rotation,center)` | Combines setRotation and setRotateCenter | |
+
 Draw3d | Info | Return
 | --- | --- | --- |
 | `mergeCuboids()` | attempts to merges 3D boxes within a draw to improve performance. Call again after editing boxs | mergeCuboids
@@ -134,6 +138,15 @@ Draw3d | Info | Return
 | --- | --- |--- |
 | `roundCorners(amount,[corners]?)` | individually select which corners to round with an array {1, 2 ,3 ,4}. Clockwise with corner 1 starting at top left. | |
 | `addBorder(color, alpha, thickness)` | Surrounds the rectangle in lines| BorderHelper
+
+
+| `surfaceBuilder` | Info
+| --- | --- |
+| `setBorder(boolean, color)` | helps visualize what the fuck your doing.
+| `rotateWithEntity(boolean)` | |
+| `rotateToPlayer(rotateToPlayer,clampPitch)` | |
+| `alignToEntityHitbox(side,rotateToSide)` | does not overwrite boundOffset
+| Sides | `"feet"` , `"head"` , `"front"` , `"back"` , `"leftSide"` , `"rightSide"`
 
 ### [Custom Class]
 
