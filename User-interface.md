@@ -27,4 +27,5 @@ end
 #indent
 ```
 
-
+## Word search
+Ctrl + f in editor to search / replace words
