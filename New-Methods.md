@@ -124,7 +124,7 @@ More alignment options. Alignment accepts the original `leftOnRight`, `bottomOnT
 Draw3d | Info | Return
 | --- | --- | --- |
 | `mergeCuboids()` | attempts to merges 3D boxes within a draw to improve performance. Call again after editing boxs | mergeCuboids
-|`sphereBuilder()`|
+|`sphereBuilder()`| Build different 2d or 3d spheres | sphereBuilder
 
 | `cyclingButton` | Info |
 | --- | --- |
@@ -163,6 +163,7 @@ Draw3d | Info | Return
 | `build() `|
 | `buildAndAdd() `|
 
+Most of these return self so you can chain.
 
 | `addScrollingFrame(x, y, width, height, color, alpha)` | Info 
 |------|--------|
